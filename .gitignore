@@ -1,0 +1,52 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+
+# Private credentials
+.env
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Testing
+.pytest_cache/
+.ruff_cache/
+
+# Raw and processed datasets
+data/raw/**
+data/processed/**
+data/boundaries/**
+
+# Trained models
+models/**
+
+# Experiment tracking
+mlruns/
+mlartifacts/
+mlflow.db
+
+# Logs
+logs/**
+
+# Large files
+*.tif
+*.tiff
+*.nc
+*.hdf
+*.parquet
+*.joblib
+*.pkl
+
+# Keep empty directories
+!.gitkeep
+
+# Operating system files
+.DS_Store
+Thumbs.db
