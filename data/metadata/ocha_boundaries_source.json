@@ -1,0 +1,14 @@
+{
+    "source": "OCHA / HDX",
+    "dataset_id": "cod-ab-som",
+    "dataset_title": "Somalia - Subnational Administrative Boundaries",
+    "source_page": "https://data.humdata.org/dataset/cod-ab-som",
+    "resource_id": "1ce9d1e9-6992-4508-93ad-ef7361667d85",
+    "resource_name": "som_admin_boundaries.geojson.zip",
+    "download_url": "https://data.humdata.org/dataset/ec140a63-5330-4376-a3df-c7ebf73cfc3c/resource/1ce9d1e9-6992-4508-93ad-ef7361667d85/download/som_admin_boundaries.geojson.zip",
+    "dataset_modified": "2026-12-08T02:30:16.612344",
+    "downloaded_at_utc": "2026-12-08T13:37:41.031261+00:00",
+    "sha256": "c1ddabe9a234212bbb032c3062f9164473fb6d787ce6e3f3468b8f1580f20ebb",
+    "file_size_bytes": 448769,
+    "local_file": "data\\raw\\boundaries\\somalia_boundaries.zip"
+}

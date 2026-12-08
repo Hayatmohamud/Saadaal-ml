@@ -1,0 +1,14 @@
+{
+    "source_file": "som_admin2.geojson",
+    "source_zip_sha256": "c1ddabe9a234212bbb032c3062f9164473fb6d787ce6e3f3468b8f1580f20ebb",
+    "somalia_district_count": 91,
+    "jubbaland_district_count": 13,
+    "regions": {
+        "Gedo": 6,
+        "Lower Juba": 4,
+        "Middle Juba": 3
+    },
+    "geometry_repairs": [],
+    "output_crs": "EPSG:4326",
+    "area_crs": "EPSG:6933"
+}
